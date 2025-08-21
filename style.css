@@ -1,0 +1,211 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+:root{
+--White: hsl(0, 0%, 100%);
+--Stone-100: hsl(30, 54%, 90%);
+--Stone-150: hsl(30, 18%, 87%);
+--Stone-600: hsl(30, 10%, 34%);
+--Stone-900: hsl(24, 5%, 18%);
+
+--Brown-800: hsl(14, 45%, 36%);
+
+--Rose-800: hsl(332, 51%, 32%);
+--Rose-50: hsl(330, 100%, 98%);
+}
+body{
+     font-family: "Young Serif", serif; 
+}
+
+img{
+    display: block;
+    width:100%;
+    border-radius: 10px;
+}
+
+.wrapper{
+   background-color:var(--Stone-100);
+   padding:2rem 4rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.flex-container{
+    display: flex;
+    flex-direction: column;
+    width:600px;
+    background-color: var(--White);
+    padding: 2rem 2rem;
+    border-radius: 10px;
+}
+
+.about{
+    margin-top: 20px;
+}
+.about p{
+    color:var(--Stone-600);
+    font-size: 0.75rem;
+    margin-top: 15px;
+    line-height: 1.25rem;
+
+}
+
+.prep-time{
+    background-color: var(--Rose-50);
+    padding:1rem 3rem;
+    margin-top: 20px;
+    border-radius: 10px;
+    line-height: 1.75rem;
+    
+}
+
+.prep-time h3{
+    color: var(--Rose-800);
+    font-size: 1rem;
+}
+
+.prep-time  b{
+    font-size: 0.75rem;
+    color:var(--Stone-900);
+    font-weight: 600;
+}
+
+.prep-time ul li{
+    color:var(--Stone-600);
+    font-size: 0.75rem;
+}
+
+ul li::marker{
+    font-size: 10px;
+}
+
+.ingredients{
+    padding: 1rem 2rem;
+    line-height: 1.75rem;
+}
+
+.ingredients h2{
+    color:var(--Brown-800);
+    font-size: 1.25rem;
+    font-weight: 500;
+      margin-left:-30px;
+}
+
+.ingredients ul li{
+    color: var(--Stone-600);
+    font-size: 0.75rem;
+}
+
+.instruction{
+    padding: 1rem 2rem;
+    line-height: 1.75rem;
+}
+
+.instruction h2{
+    color:var(--Brown-800);
+     margin-left:-30px;
+     font-size: 1.25rem;
+    font-weight: 500;
+}
+
+.instruction b{
+    font-size: 0.75rem;
+    color:var(--Stone-900);
+    font-weight: 600;
+}
+
+.instruction  ol li{
+     color:var(--Stone-600);
+    font-size: 0.75rem;
+}
+
+ol li::marker{
+    color: var(--Brown-800);
+    font-weight: bold;
+}
+
+.nutrition{
+    padding: 1rem 2rem;
+    line-height: 1.75rem;
+}
+
+.nutrition h2{
+     color:var(--Brown-800);
+     margin-left:-30px;
+     font-size: 1.25rem;
+    font-weight: 500;
+}
+
+.nutrition p{
+    color:var(--Stone-600);
+    font-size: 0.75rem;
+    margin-left:-30px;
+}
+
+table{
+   border-collapse: collapse;
+   width: 100%;
+   text-align: left;
+}
+
+th,td{
+    padding: 8px;
+    border-bottom: 1px solid var(--Stone-150);
+    font-size: 0.75rem;
+}
+
+th{
+    color:var(--Stone-600);
+    font-weight: normal;
+}
+
+td{
+    color:var(--Brown-800);
+    font-weight: 600;
+}
+
+.my-table tr:last-child td,
+.my-table tr:last-child th{
+  border-bottom: none;
+}
+
+.ingredients, 
+.instruction {
+    /* space before line */
+  padding-bottom: 1rem;
+  /* space after line */       
+  margin-bottom: 1rem;        
+  border-bottom: 1px solid var(--Stone-150); /* your light gray border */
+}
+
+@media screen and (max-width: 600px) {
+  .wrapper {
+    background-color: #ffffff; /* white background */
+  color: #5a3a29; /* brown text */
+  margin: 0;
+  padding: 0;
+  }
+
+.flex-container{
+    padding: 0 ;
+    margin: 0;
+}
+.image img{
+    width: 100%;
+    display: block;
+    border-radius: 0;
+}
+
+.recipe{
+    padding:0 1rem 1rem 2rem;
+}
+  
+.nutrition p{
+    /* text-align: justify; */
+}
+}
